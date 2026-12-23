@@ -251,4 +251,4 @@ PYTHONPATH=src .venv-runtime/bin/python -m unittest discover -s tests
 - условия действуют бессрочно, весь срок действия исключительного права
 - сторонние библиотеки и шрифты остаются под своими лицензиями (`THIRD_PARTY_NOTICES`, `product/backend/fonts/LICENSE_LIBERATION`)
 
-Для разрешения на использование - [@coder-smookki](https://github.com/coder-smookki).
+Для разрешения на использование - [Telegram @smokkkkiiii](https://t.me/smokkkkiiii) или [smookki@yandex.ru](mailto:smookki@yandex.ru).
